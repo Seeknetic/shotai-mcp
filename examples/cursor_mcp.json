@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "shotai": {
+      "url": "http://127.0.0.1:23817/sse",
+      "transport": "sse",
+      "headers": {
+        "Authorization": "Bearer YOUR_SHOTAI_AUTH_TOKEN"
+      }
+    }
+  }
+}

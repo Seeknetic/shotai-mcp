@@ -1,0 +1,37 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "name": "io.shotai/shotai-mcp",
+  "title": "ShotAI MCP",
+  "description": "Zero-dependency stdio-to-SSE MCP bridge for searching local video footage libraries via ShotAI Desktop (macOS & Windows).",
+  "websiteUrl": "https://www.shotai.io/en/docs/mcp",
+  "repository": {
+    "url": "https://github.com/Seeknetic/shotai-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@seeknetic/shotai-mcp",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "SHOTAI_MCP_URL",
+          "description": "Local ShotAI SSE endpoint URL (default: http://127.0.0.1:23817/sse)",
+          "isRequired": false,
+          "isSecret": false,
+          "default": "http://127.0.0.1:23817/sse"
+        },
+        {
+          "name": "SHOTAI_MCP_TOKEN",
+          "description": "Bearer Auth Token from ShotAI Desktop (Settings -> About -> External Agents)",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
