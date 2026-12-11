@@ -1,5 +1,5 @@
 {
-  "name": "@seeknetic/shotai-mcp",
+  "name": "shotai-mcp",
   "version": "1.0.0",
   "description": "Zero-dependency stdio-to-SSE Model Context Protocol (MCP) bridge for connecting Claude Desktop, Cursor, Windsurf, and other MCP clients to ShotAI's local video search server.",
   "type": "module",

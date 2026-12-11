@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * @seeknetic/shotai-mcp
+ * shotai-mcp
  * Zero-dependency stdio-to-SSE MCP bridge for ShotAI's local MCP Server.
  * Docs: https://www.shotai.io/en/docs/mcp
  */

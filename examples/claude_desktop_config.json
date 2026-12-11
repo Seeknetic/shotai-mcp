@@ -4,7 +4,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@seeknetic/shotai-mcp"
+        "shotai-mcp"
       ],
       "env": {
         "SHOTAI_MCP_URL": "http://127.0.0.1:23817/sse",

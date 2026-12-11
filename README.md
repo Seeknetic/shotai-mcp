@@ -1,4 +1,4 @@
-# ShotAI MCP (`@seeknetic/shotai-mcp`)
+# ShotAI MCP (`shotai-mcp`)
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Node.js >= 18](https://img.shields.io/badge/Node.js-%3E%3D18-339933.svg)](package.json)
@@ -19,13 +19,13 @@ Connect **Claude Desktop**, **Cursor**, **Claude Code**, **Windsurf**, **Cline**
 
 ShotAI Desktop exposes a built-in local MCP Server over **SSE** (`http://127.0.0.1:23817/sse`) authenticated with a Bearer token. Several MCP clients (including Claude Desktop) require `stdio` servers or do not reliably pass custom `Authorization` headers to local SSE endpoints.
 
-`@seeknetic/shotai-mcp` bridges `stdin`/`stdout` JSON-RPC directly to ShotAI's local SSE endpoint with **zero external runtime dependencies** and **no access to internal app databases**—it only uses the explicit endpoint and Auth Token you configure.
+`shotai-mcp` bridges `stdin`/`stdout` JSON-RPC directly to ShotAI's local SSE endpoint with **zero external runtime dependencies** and **no access to internal app databases**—it only uses the explicit endpoint and Auth Token you configure.
 
 ```text
 MCP Client (Claude Desktop / Cursor / Claude Code)
    │  stdio (JSON-RPC)
    ▼
-@seeknetic/shotai-mcp (Node.js >= 18, zero deps)
+shotai-mcp (Node.js >= 18, zero deps)
    │  GET /sse + POST /message?sessionId=...
    │  Authorization: Bearer <SHOTAI_MCP_TOKEN>
    ▼
@@ -50,7 +50,7 @@ ShotAI Desktop Local MCP Server (http://127.0.0.1:23817/sse)
 Test your connection and Bearer token before wiring up an AI client:
 
 ```bash
-SHOTAI_MCP_TOKEN="YOUR_SHOTAI_AUTH_TOKEN" npx -y @seeknetic/shotai-mcp --check
+SHOTAI_MCP_TOKEN="YOUR_SHOTAI_AUTH_TOKEN" npx -y shotai-mcp --check
 ```
 
 Or from a cloned repository:
@@ -72,7 +72,7 @@ SHOTAI_MCP_TOKEN="YOUR_SHOTAI_AUTH_TOKEN" node ./bin/shotai-mcp.mjs --check
   "mcpServers": {
     "shotai": {
       "command": "npx",
-      "args": ["-y", "@seeknetic/shotai-mcp"],
+      "args": ["-y", "shotai-mcp"],
       "env": {
         "SHOTAI_MCP_URL": "http://127.0.0.1:23817/sse",
         "SHOTAI_MCP_TOKEN": "YOUR_SHOTAI_AUTH_TOKEN"
