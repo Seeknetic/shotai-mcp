@@ -4,7 +4,7 @@
   "description": "Zero-dependency stdio-to-SSE Model Context Protocol (MCP) bridge for connecting Claude Desktop, Cursor, Windsurf, and other MCP clients to ShotAI's local video search server.",
   "type": "module",
   "bin": {
-    "shotai-mcp": "./bin/shotai-mcp.mjs"
+    "shotai-mcp": "bin/shotai-mcp.mjs"
   },
   "files": [
     "bin/",
@@ -34,7 +34,7 @@
   "homepage": "https://www.shotai.io/en/docs/mcp",
   "repository": {
     "type": "git",
-    "url": "https://github.com/Seeknetic/shotai-mcp.git"
+    "url": "git+https://github.com/Seeknetic/shotai-mcp.git"
   },
   "bugs": {
     "url": "https://github.com/Seeknetic/shotai-mcp/issues"
